@@ -1,0 +1,2 @@
+# python-darsliklari
+pythen darsliklari
